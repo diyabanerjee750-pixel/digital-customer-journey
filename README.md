@@ -8,6 +8,11 @@ analysis, frontend investigation and technical validation to understand
 where conversion was weakest and identify measurable improvements to the
 digital experience.
 
+## Live Project
+
+- [View Live Application](https://digital-customer-journey.vercel.app)
+- [View Analytics Dashboard](https://digital-customer-journey.vercel.app/dashboard)
+
 ## Business Problem
 
 An e-commerce business was receiving customer traffic, but only 21.06%
