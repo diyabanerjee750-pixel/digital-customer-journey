@@ -1,0 +1,53 @@
+LIGHTHOUSE MOBILE - PRODUCTION BUILD
+
+Baseline
+Performance: 74
+FCP: 1.4s
+LCP: 2.2s
+TBT: 0ms
+CLS: 0.909
+Speed Index: 1.4s
+
+After Image Dimension Optimisation
+Performance: 82
+FCP: 1.4s
+LCP: 2.2s
+TBT: 0ms
+CLS: 0.338
+Speed Index: 1.4s
+
+Measured Improvement
+CLS reduction: 62.8%
+Performance score: 74 -> 82
+
+Second Optimisation - Product Card Layout Stabilisation
+
+Change Applied:
+Added a minimum height to product cards and reserved a consistent
+image aspect ratio to reduce layout movement while page content loads.
+
+Before Second Optimisation:
+Performance: 82
+FCP: 1.4s
+LCP: 2.2s
+TBT: 0ms
+CLS: 0.338
+Speed Index: 1.4s
+
+After Second Optimisation:
+Performance: 95
+FCP: 1.4s
+LCP: 2.3s
+TBT: 0ms
+CLS: 0.113
+Speed Index: 1.4s
+
+Second Optimisation Improvement:
+CLS reduction: 66.6%
+Performance score: 82 -> 95
+
+Overall Improvement From Baseline:
+CLS: 0.909 -> 0.113
+Overall CLS reduction: 87.6%
+Performance score: 74 -> 95
+Testing Method: Google Lighthouse, Mobile mode, Vite production build
